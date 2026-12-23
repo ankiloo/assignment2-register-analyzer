@@ -32,11 +32,11 @@ Special-purpose registers:
 
 RIP grows after each instruction by the length of that instruction in bytes, so the step is not always the same. Jumps, calls and returns set it to a new address. RSP decreases by 8 after `push` and increases by 8 after `pop`.
 
-![task1](docs/screenshots/task1.png)
-![rax_before](docs/screenshots/rax_before.png)
-![rax_al](docs/screenshots/rax_al.png)
-![rax_ax](docs/screenshots/rax_ax.png)
-![rax_eax](docs/screenshots/rax_eax.png)
+![task1](docs/screenshots/shot1.png)
+![rax_before](docs/screenshots/shot2.png)
+![rax_al](docs/screenshots/shot3.png)
+![rax_ax](docs/screenshots/shot4.png)
+![rax_eax](docs/screenshots/shot5.png)
 
 ## C. Addressing modes
 
@@ -56,8 +56,8 @@ Effective address = base + index × scale + displacement. The scale is 8 because
 | numbers[2] | [rbx + rsi*8 + 8], rsi = 1 | 16 | 30 |
 | numbers[4] | [rbx + rsi*8 + 24], rsi = 1 | 32 | 50 |
 
-![registers](docs/screenshots/reg_imm.png)
-![memory](docs/screenshots/memory.png)
+![registers](docs/screenshots/shot6.png)
+![memory](docs/screenshots/shot7.png)
 
 ## D. Processor flags
 
@@ -73,9 +73,9 @@ ZF is 1 when the result is zero. CF shows an unsigned carry or borrow. SF copies
 - 3 is smaller than 5, so the CPU needs a borrow: CF = 1. The highest bit of 0xFFFE is 1, so SF = 1.
 - 127 is the largest signed 8-bit number. Adding 1 gives 0x80, which means -128, so OF = 1. As unsigned numbers 127 + 1 = 128 fits in 8 bits, so CF = 0.
 
-![ZF](docs/screenshots/flag_zf.png)
-![CF and SF](docs/screenshots/flag_cf_sf.png)
-![OF](docs/screenshots/flag_of.png)
+![ZF](docs/screenshots/shot8.png)
+![CF and SF](docs/screenshots/shot9.png)
+![OF](docs/screenshots/shot10.png)
 
 ## E. Bitwise operations
 
@@ -91,12 +91,12 @@ ZF is 1 when the result is zero. CF shows an unsigned carry or borrow. SF copies
 - XOR gives 1 if the bits differ. Bits 0, 1, 4 and 5 differ.
 - NOT inverts every bit. It does not change any flags, by the design of the instruction.
 
-![AND](docs/screenshots/and.png)
-![OR](docs/screenshots/or.png)
-![XOR](docs/screenshots/xor.png)
+![AND](docs/screenshots/shot11.png)
+![OR](docs/screenshots/shot12.png)
+![XOR](docs/screenshots/shot13.png)
 ![NOT](docs/screenshots/not.png)
 
-## F. How to run
+## F. How to run 
 
 1. Install SASM. In Settings → Build choose NASM and x64.
 2. Open `src/register_analyzer.asm`.
@@ -107,4 +107,4 @@ ZF is 1 when the result is zero. CF shows an unsigned carry or borrow. SF copies
 
 I learned that one register has several sizes and that writing a small part can keep or clear the other bits. Addressing modes let the program build a memory address from a base, an index, a scale and a displacement, which is useful for arrays. Flags tell the program what happened in the last operation, so they are needed for decisions. Bitwise operations are used for masks, permissions and toggling bits.
 
-Challenges: Challenges: At first I did not have SASM on my computer, so I prepared the code on GitHub first and ran it in SASM later.
+Challenges: : I wasn't able to open and run SASM on my MacBook. To solve this, I moved my workflow to GitHub Codespaces, where I wrote, assembled, and ran the code directly in the browser terminal.

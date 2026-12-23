@@ -1,1 +1,5 @@
-init: create assembly project structure
+*.o
+*.obj
+*.exe
+*.out
+.DS_Store

@@ -94,7 +94,6 @@ ZF is 1 when the result is zero. CF shows an unsigned carry or borrow. SF copies
 ![AND](docs/screenshots/shot11.png)
 ![OR](docs/screenshots/shot12.png)
 ![XOR](docs/screenshots/shot13.png)
-![NOT](docs/screenshots/not.png)
 
 ## F. How to run 
 
